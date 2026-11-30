@@ -26,24 +26,18 @@ Check out our [tech blog](https://www.qoherent.ai/categories/tech-blog/) to disc
 
 Explore our public projects, both here and on [RIA Hub](https://riahub.ai)! We're proud to offer a wide range of tutorials showcasing how we apply machine learning to identify things in wireless spectrum.
 
-## 🍿 Fun facts about us
+## 💻 Core Maintainers
 
-- [Adrian](https://github.com/adrian-qoherent) can decipher Morse Code by ear and has established two-way radio communication with over 100 countries 📻🌍
+- [Ash](https://github.com/abeigi)  🦾
 
-- [Ash](https://github.com/abeigi) can bench press 370... but not 375 🦾
+- [Ben](https://github.com/benChinnery)  🎬
 
-- [Ben](https://github.com/benChinnery) is passionate about video editing and has been creating videos since the age of 11 🎬
+- [Gillian](https://github.com/fordg1)  🎭
 
-- [Elsayed](https://github.com/ElsayedMMohammed) can pinpoint every single country on the map 🗺️📍
+- [Keyvan](https://github.com/2bigO). 🤖
 
-- [Gael](https://github.com/gakest2000) loves writing stories and role-playing character interactions ✍️🎭
+- [Lorne](https://github.com/lswersk)  📐
 
-- [Gillian](https://github.com/fordg1) is passionate about musical theatre. Had it not been for her love of engineering, she would have pursued a career in the performing arts 🎭
+- [Madrigal](https://github.com/MadrigalDW)  🤸‍♀️
 
-- [Jonny](https://github.com/jrhughes003) can play 6 different instruments: alto, tenor, and baritone saxophone, guitar, drums, and piano! 🎶
-
-- [Lorne](https://github.com/lswersk) can bend his thumb 90° backward 📐
-
-- [Madrigal](https://github.com/MadrigalDW) has done aerial acrobatics since she was 9, including silks, hammock, and straps 🤸‍♀️
-
-- [Pasquale](https://github.com/pasquale8120) is the 2019 champion of the Susan Hood Trophy Race, the coolest sailing race on Lake Ontario ⛵
+- [Muq](https://github.com/muqtadir66). 🧑‍🔬
