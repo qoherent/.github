@@ -30,6 +30,8 @@ Explore our public projects, both here and on [RIA Hub](https://riahub.ai)! We'r
 
 - [Ash](https://github.com/abeigi) 🦾
 
+- [Benny](https://github.com/benmofli) 📝
+
 - [Ben](https://github.com/benChinnery) 🎬
 
 - [Gillian](https://github.com/fordg1) 🎭
