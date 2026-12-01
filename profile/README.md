@@ -34,16 +34,11 @@ Explore our public projects, both here and on [RIA Hub](https://riahub.ai)! We'r
 
 - [Ben](https://github.com/benChinnery) is passionate about video editing and has been creating videos since the age of 11 🎬
 
-- [Elsayed](https://github.com/ElsayedMMohammed) can pinpoint every single country on the map 🗺️📍
-
 - [Gael](https://github.com/gakest2000) loves writing stories and role-playing character interactions ✍️🎭
 
 - [Gillian](https://github.com/fordg1) is passionate about musical theatre. Had it not been for her love of engineering, she would have pursued a career in the performing arts 🎭
-
-- [Jonny](https://github.com/jrhughes003) can play 6 different instruments: alto, tenor, and baritone saxophone, guitar, drums, and piano! 🎶
 
 - [Lorne](https://github.com/lswersk) can bend his thumb 90° backward 📐
 
 - [Madrigal](https://github.com/MadrigalDW) has done aerial acrobatics since she was 9, including silks, hammock, and straps 🤸‍♀️
 
-- [Pasquale](https://github.com/pasquale8120) is the 2019 champion of the Susan Hood Trophy Race, the coolest sailing race on Lake Ontario ⛵
