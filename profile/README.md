@@ -28,16 +28,16 @@ Explore our public projects, both here and on [RIA Hub](https://riahub.ai)! We'r
 
 ## 💻 Core Maintainers
 
-- [Ash](https://github.com/abeigi)  🦾
+- [Ash](https://github.com/abeigi) 🦾
 
-- [Ben](https://github.com/benChinnery)  🎬
+- [Ben](https://github.com/benChinnery) 🎬
 
-- [Gillian](https://github.com/fordg1)  🎭
+- [Gillian](https://github.com/fordg1) 🎭
 
 - [Keyvan](https://github.com/2bigO) 🤖
 
-- [Lorne](https://github.com/lswersk)  📐
+- [Lorne](https://github.com/lswersk) 📐
 
-- [Madrigal](https://github.com/MadrigalDW)  🤸‍♀️
+- [Madrigal](https://github.com/MadrigalDW) 🤸‍♀️
 
-- [Muq](https://github.com/muqtadir66) 🧑‍🔬
+- [Muq](https://github.com/muqtadir66) 🐐
